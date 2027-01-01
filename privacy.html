@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy · AI Mode Ask in Popup</title>
+    <style>
+      body {
+        margin: 0 auto;
+        max-width: 720px;
+        padding: 32px 20px 64px;
+        font-family: Georgia, "Times New Roman", serif;
+        line-height: 1.55;
+        color: #202124;
+        background: #fff;
+      }
+      h1, h2 { font-family: Arial, sans-serif; line-height: 1.25; }
+      a { color: #1a73e8; }
+    </style>
+  </head>
+  <body>
+    <p><a href="index.html">AI Mode Ask in Popup</a></p>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: January 1, 2027</p>
+    <p>
+      AI Mode Ask in Popup is an unofficial Chrome extension for use with Google AI Mode.
+      This policy explains what information the extension handles and how that information is used.
+    </p>
+
+    <h2>What the extension does</h2>
+    <p>
+      When you highlight text in a Google AI Mode chat and choose <strong>Ask in popup</strong>,
+      the extension opens the same AI Mode chat in a separate popup window and sends your
+      follow-up question there. The original tab stays where you were reading.
+    </p>
+
+    <h2>Information the extension handles</h2>
+    <p>The extension handles only the information needed for that feature:</p>
+    <ul>
+      <li>The text you highlight on a Google AI Mode answer</li>
+      <li>The question you type, or the default question <code>Explain this in more detail.</code> if you leave the box empty</li>
+      <li>The current Google AI Mode chat URL, so the popup can reopen the same thread</li>
+      <li>Temporary Chrome session data: the pending question, and the popup window and tab IDs</li>
+    </ul>
+    <p>
+      If the question cannot be sent automatically, you can copy it to the clipboard with
+      <strong>Copy question</strong>.
+    </p>
+
+    <h2>How the information is used</h2>
+    <p>
+      The highlighted text and question are used only to build the follow-up prompt and send it
+      to the same Google AI Mode chat in the popup. Google then handles that chat under Google’s
+      own terms and privacy policy.
+    </p>
+    <p>
+      The extension does not send this information to the developer. It does not use analytics,
+      advertising, or an account system.
+    </p>
+
+    <h2>Where the information is stored</h2>
+    <p>
+      The pending question and popup IDs are stored in <code>chrome.storage.session</code> on your
+      device. That session data is removed after the popup receives the question, or when the
+      popup window is closed.
+    </p>
+    <p>
+      The extension does not keep a history of your highlights or questions after that handover.
+    </p>
+
+    <h2>Sharing</h2>
+    <p>
+      The extension does not sell, rent, or share your information with the developer or with
+      third parties for advertising or any unrelated purpose.
+    </p>
+    <p>
+      The follow-up prompt is entered into Google AI Mode in your own browser, because that is
+      the feature you asked for.
+    </p>
+
+    <h2>Limited Use</h2>
+    <p>
+      The use of information received from Google APIs will adhere to the
+      <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>,
+      including the Limited Use requirements.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy can be sent through the project repository:
+      <a href="https://github.com/mehmetertac/AI-mode-not-lose-context">https://github.com/mehmetertac/AI-mode-not-lose-context</a>
+    </p>
+  </body>
+</html>

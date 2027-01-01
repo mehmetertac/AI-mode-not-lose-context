@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AI Mode Ask in Popup",
+  "version": "1.0.0",
+  "description": "Ask about highlighted text for use with Google AI Mode, in a separate window, without losing chat position.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.google.com/search*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/search*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
